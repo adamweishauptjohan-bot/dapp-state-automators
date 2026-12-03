@@ -18,6 +18,6 @@ Decentralized applications often suffer from slow on-chain data indexing and com
 
 ## Future Roadmap
 - **v0.3.0:** Add support for multi-chain RPC fallback providers.
-- **v0.5.0:** Implement Redis caching for high-throughput event streams.
+- **v0.5.0:** Implement Redis caching for high-throughput event streams
 - **v1.0.0:** Full production release with improved security audits and rate-limiting middleware.
 - 
